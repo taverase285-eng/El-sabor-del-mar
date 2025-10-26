@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú | El Sabor del Mar</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans">
+    <custom-navbar></custom-navbar>
+    
+    <!-- Menu Header -->
+    <section class="relative py-20 bg-blue-800 text-white">
+        <div class="absolute inset-0 bg-black/50"></div>
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <h1 class="text-4xl md:text-6xl font-serif mb-4">Nuestro Menú</h1>
+            <p class="text-xl md:text-2xl mb-8">Descubre los auténticos sabores del Caribe</p>
+        </div>
+    </section>
+
+    <!-- Menu Navigation -->
+    <div class="sticky top-16 bg-white shadow-md z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex overflow-x-auto py-4 hide-scrollbar">
+                <button class="menu-category-btn active px-6 py-2 whitespace-nowrap" data-category="entradas">Entradas</button>
+                <button class="menu-category-btn px-6 py-2 whitespace-nowrap" data-category="mariscos">Mariscos</button>
+                <button class="menu-category-btn px-6 py-2 whitespace-nowrap" data-category="pescados">Pescados</button>
+                <button class="menu-category-btn px-6 py-2 whitespace-nowrap" data-category="carnes">Carnes</button>
+                <button class="menu-category-btn px-6 py-2 whitespace-nowrap" data-category="postres">Postres</button>
+                <button class="menu-category-btn px-6 py-2 whitespace-nowrap" data-category="bebidas">Bebidas</button>
+            </div>
+        </div>
+    </div>
+    <!-- Menu Sections -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4" id="menu-container">
+            <!-- Menu sections will be dynamically loaded here -->
+        </div>
+    </section>
+
+    <!-- Success Message (hidden by default) -->
+    <div class="container mx-auto px-4 max-w-2xl py-16">
+        <div class="reservation-success">
+            <div class="text-green-500 text-6xl mb-4">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">¡Reservación Confirmada!</h3>
+            <p class="text-gray-600 mb-6">Te esperamos en El Sabor del Mar. Hemos enviado los detalles a tu email.</p>
+            <a href="/" class="inline-block bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 px-8 rounded-full transition-all">
+                Volver al Inicio
+            </a>
+        </div>
+    </div>
+<!-- Item 2 -->
+                    <div class="menu-item p-6 border border-gray-200 rounded-lg hover:shadow-lg transition-all">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                            <img src="descarga (2).jpg" alt="Empanadas de langosta" class="menu-img w-24 h-24 rounded-full object-cover">
+</div>
+                            <div>
+                                <h3 class="text-xl font-bold">Empanadas de Langosta</h3>
+                                <p class="text-gray-600 my-2">Empanadas rellenas de langosta con especias caribeñas</p>
+                                <p class="text-amber-500 font-bold">RD$ 550</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="menu-item p-6 border border-gray-200 rounded-lg hover:shadow-lg transition-all">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                            <img src="descarga (3).jpg" alt="Ceviche mixto" class="menu-img w-24 h-24 rounded-full object-cover">
+</div>
+                            <div>
+                                <h3 class="text-xl font-bold">Ceviche Mixto</h3>
+                                <p class="text-gray-600 my-2">Mezcla de pescado, camarón y pulpo marinados en limón</p>
+                                <p class="text-amber-500 font-bold">RD$ 650</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="menu-item p-6 border border-gray-200 rounded-lg hover:shadow-lg transition-all">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                            <img src="descarga (4).jpg" alt="Arepitas de yuca" class="menu-img w-24 h-24 rounded-full object-cover">
+</div>
+                            <div>
+                                <h3 class="text-xl font-bold">Arepitas de Yuca</h3>
+                                <p class="text-gray-600 my-2">Deliciosas arepitas de yuca con mojo de ajo</p>
+                                <p class="text-amber-500 font-bold">RD$ 350</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mariscos -->
+            <div class="menu-section hidden" id="mariscos">
+                <h2 class="text-3xl font-serif text-blue-800 mb-8 border-b pb-2">Mariscos</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Item 1 -->
+                    <div class="menu-item p-6 border border-gray-200 rounded-lg hover:shadow-lg transition-all">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                            <img src="assets/images/menu/thumbnails/langosta-ajillo.jpg" alt="Langosta al ajillo" class="menu-img w-24 h-24 rounded-full object-cover">
+</div>
+                            <div>
+                                <h3 class="text-xl font-bold">Langosta al Ajillo</h3>
+                                <p class="text-gray-600 my-2">Langosta fresca con salsa de ajo y hierbas, acompañada de tostones</p>
+                                <p class="text-amber-500 font-bold">RD$ 1,450</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="menu-item p-6 border border-gray-200 rounded-lg hover:shadow-lg transition-all">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                            <img src="assets/images/menu/thumbnails/paella-marinera.jpg" alt="Paella marinera" class="menu-img w-24 h-24 rounded-full object-cover">
+</div>
+                            <div>
+                                <h3 class="text-xl font-bold">Paella Marinera</h3>
+                                <p class="text-gray-600 my-2">Arroz con mezcla de mariscos, preparado al estilo tradicional</p>
+                                <p class="text-amber-500 font-bold">RD$ 1,250</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="menu-item p-6 border border-gray-200 rounded-lg hover:shadow-lg transition-all">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                            <img src="assets/images/menu/thumbnails/camarones-coco.jpg" alt="Camarones al coco" class="menu-img w-24 h-24 rounded-full object-cover">
+</div>
+                            <div>
+                                <h3 class="text-xl font-bold">Camarones al Coco</h3>
+                                <p class="text-gray-600 my-2">Camarones empanizados en coco con salsa tropical</p>
+                                <p class="text-amber-500 font-bold">RD$ 950</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="menu-item p-6 border border-gray-200 rounded-lg hover:shadow-lg transition-all">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0">
+                            <img src="assets/images/menu/thumbnails/pulpo-parrilla.jpg" alt="Pulpo a la parrilla" class="menu-img w-24 h-24 rounded-full object-cover">
+</div>
+                            <div>
+                                <h3 class="text-xl font-bold">Pulpo a la Parrilla</h3>
+                                <p class="text-gray-600 my-2">Tentáculos de pulpo con especias y reducción de vino blanco</p>
+                                <p class="text-amber-500 font-bold">RD$ 1,150</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other sections would follow the same pattern... -->
+            
+            <!-- Beverage Menu -->
+            <div class="mt-16">
+                <h2 class="text-3xl font-serif text-blue-800 mb-8 border-b pb-2">Bebidas Tropicales</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Drink 1 -->
+                    <div class="bg-blue-50 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold mb-1">Piña Colada</h3>
+                        <p class="text-gray-600 mb-2">La clásica combinación de piña, coco y ron</p>
+                        <p class="text-amber-500 font-bold">RD$ 350</p>
+                    </div>
+                    <!-- Drink 2 -->
+                    <div class="bg-blue-50 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold mb-1">Mamajuana</h3>
+                        <p class="text-gray-600 mb-2">Bebida tradicional dominicana con hierbas y especias</p>
+                        <p class="text-amber-500 font-bold">RD$ 450</p>
+                    </div>
+                    <!-- Drink 3 -->
+                    <div class="bg-blue-50 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold mb-1">Mojito</h3>
+                        <p class="text-gray-600 mb-2">Ron, menta, lima, azúcar y agua mineral</p>
+                        <p class="text-amber-500 font-bold">RD$ 320</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 bg-amber-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-serif text-blue-800 mb-6">¿Listo para disfrutar de nuestros sabores?</h2>
+            <p class="text-xl mb-8">Reserva tu mesa ahora y vive una experiencia gastronómica única frente al mar</p>
+            <a href="#reservas" class="inline-block bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-full transition-all transform hover:scale-105">
+                Reservar Ahora
+            </a>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

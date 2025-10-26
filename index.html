@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Sabor del Mar | Boca Chica</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- GSAP Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Modern CSS & JS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio,line-clamp"></script>
+    <script src="https://unpkg.com/swiper@9/swiper-bundle.min.js"></script>
+</head>
+<body class="font-sans">
+    <custom-navbar></custom-navbar>
+    <!-- Hero Section -->
+    <section id="hero" class="relative h-screen flex items-center justify-center text-white overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-blue-900/70 to-amber-900/50 z-10"></div>
+        <video autoplay muted loop playsinline class="absolute w-full h-full object-cover">
+            <source src="assets/videos/hero-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+<div class="z-20 text-center px-4 max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif mb-6 animate-fade-in">El Sabor del Mar</h1>
+            <p class="text-xl md:text-2xl lg:text-3xl mb-10 font-light animate-fade-in animate-delay-200">Sabores auténticos del Caribe con vista al mar</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in animate-delay-400">
+                <a href="#reservas" class="bg-amber-500 hover:bg-amber-600 text-white font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105 hover:shadow-lg">
+                    Reservar mesa <i class="fas fa-chevron-right ml-2"></i>
+                </a>
+                <a href="menu.html" class="border-2 border-white hover:bg-white/20 text-white font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105">
+                    Ver menú
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-0 right-0 z-20 text-center">
+            <a href="#about" class="inline-block p-2 animate-bounce">
+                <i class="fas fa-chevron-down text-2xl text-white"></i>
+            </a>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="py-28 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2 relative">
+                    <div class="relative group">
+                    <img src="picture.png" alt="Restaurante El Sabor del Mar" 
+                            class="rounded-2xl shadow-2xl w-full h-auto transform group-hover:scale-105 transition-transform duration-500">
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent rounded-2xl"></div>
+                        <div class="absolute bottom-6 left-6">
+                            <span class="inline-block bg-amber-500 text-white px-4 py-2 rounded-full text-sm font-bold">
+                                Desde 2010
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <span class="text-amber-500 font-bold tracking-wider mb-4 block">NUESTRA HISTORIA</span>
+                    <h2 class="text-4xl md:text-5xl font-serif text-gray-900 mb-8">Más que un restaurante, una tradición</h2>
+                    <div class="space-y-6 text-gray-600">
+                        <p>En el corazón de Boca Chica, El Sabor del Mar ha sido testigo de incontables momentos memorables desde 2010. Nuestra pasión por la cocina caribeña se refleja en cada plato que servimos, preparado con ingredientes frescos y recetas transmitidas por generaciones.</p>
+                        <p>Ubicados frente al mar, ofrecemos una experiencia gastronómica que combina sabores auténticos con un ambiente relajado y vistas espectaculares al atardecer caribeño.</p>
+                    </div>
+                    <div class="mt-10 grid grid-cols-2 gap-4">
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-fish text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900">Pescado fresco</h3>
+                                <p class="text-sm text-gray-500">Del mar a tu mesa</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-amber-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-leaf text-amber-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900">Ingredientes locales</h3>
+                                <p class="text-sm text-gray-500">Productos de temporada</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Highlights Section -->
+    <section class="py-20 bg-gradient-to-b from-blue-50 to-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-amber-500 font-bold tracking-wider mb-4 block">LO QUE NOS DIFERENCIA</span>
+                <h2 class="text-4xl md:text-5xl font-serif text-gray-900 mb-6">Una experiencia gastronómica única</h2>
+                <p class="text-gray-600">En El Sabor del Mar, cada detalle está cuidadosamente diseñado para ofrecerte lo mejor de la cocina caribeña.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-10 rounded-2xl shadow-lg text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-award text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Ingredientes Premium</h3>
+                    <p class="text-gray-600">Pescados y mariscos frescos del día, seleccionados personalmente por nuestros chefs.</p>
+                </div>
+                <div class="bg-white p-10 rounded-2xl shadow-lg text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="bg-amber-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-utensils text-amber-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Técnicas ancestrales</h3>
+                    <p class="text-gray-600">Recetas tradicionales perfeccionadas a lo largo de generaciones de cocineros caribeños.</p>
+                </div>
+                <div class="bg-white p-10 rounded-2xl shadow-lg text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-wine-glass-alt text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Ambiente excepcional</h3>
+                    <p class="text-gray-600">Ubicación privilegiada frente al mar con puestas de sol espectaculares.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Menu Preview -->
+    <section id="menu" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-serif text-center text-blue-800 mb-12">Nuestros Platos Destacados</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Item 1 -->
+                <div class="overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <img src="picture4.png  " alt="Langosta al ajillo" class="w-full h-64 object-cover">
+<div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Langosta al Ajillo</h3>
+                        <p class="text-gray-600 mb-4">Langosta fresca con salsa de ajo y hierbas, acompañada de tostones</p>
+                        <p class="text-amber-500 font-bold">RD$ 1,450</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <img src="picture2.png" alt="Mofongo de camarones" class="w-full h-64 object-cover">
+<div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Mofongo de Camarones</h3>
+                        <p class="text-gray-600 mb-4">Plátanos verdes machacados con camarones en salsa criolla</p>
+                        <p class="text-amber-500 font-bold">RD$ 850</p>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <img src="picture3.png" alt="Pescado con coco" class="w-full h-64 object-cover">
+<div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Pescado con Coco</h3>
+                        <p class="text-gray-600 mb-4">Filete de pescado fresco en salsa de coco y especias caribeñas</p>
+                        <p class="text-amber-500 font-bold">RD$ 950</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="menu.html" class="inline-block border-2 border-amber-500 text-amber-500 hover:bg-amber-500 hover:text-white font-bold py-3 px-8 rounded-full transition-all">
+                    Ver Menú Completo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section id="reservas" class="py-20 bg-blue-800 text-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-serif mb-6">Reserva tu mesa</h2>
+                    <p class="mb-8">Asegura tu lugar en nuestro restaurante. Completa el formulario o llámanos directamente al <span class="font-bold">+1 809-555-1234</span></p>
+                    <form class="space-y-4">
+                        <div>
+                            <label for="name" class="block mb-1">Nombre</label>
+                            <input type="text" id="name" class="w-full p-3 rounded bg-blue-700 border border-blue-600 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div>
+                        <div>
+                            <label for="phone" class="block mb-1">Teléfono</label>
+                            <input type="tel" id="phone" class="w-full p-3 rounded bg-blue-700 border border-blue-600 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label for="date" class="block mb-1">Fecha</label>
+                                <input type="date" id="date" class="w-full p-3 rounded bg-blue-700 border border-blue-600 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                            </div>
+                            <div>
+                                <label for="time" class="block mb-1">Hora</label>
+                                <select id="time" class="w-full p-3 rounded bg-blue-700 border border-blue-600 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                    <option>12:00 PM</option>
+                                    <option>1:00 PM</option>
+                                    <option>2:00 PM</option>
+                                    <option>6:00 PM</option>
+                                    <option>7:00 PM</option>
+                                    <option>8:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="guests" class="block mb-1">Número de personas</label>
+                            <select id="guests" class="w-full p-3 rounded bg-blue-700 border border-blue-600 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                <option>1 persona</option>
+                                <option>2 personas</option>
+                                <option>3 personas</option>
+                                <option>4 personas</option>
+                                <option>5+ personas</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-4 rounded transition-all">
+                            Confirmar Reservación
+                        </button>
+                    </form>         
+                </div>
+                <div class="md:w-1/2">
+                    <div class="aspect-w-16 aspect-h-9 bg-gray-700 rounded-lg overflow-hidden">
+                      <!-- Google Maps Embed -->
+                      <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3829.392456168451!2d-69.06764548490214!3d18.401916106153926!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf55b5c8b40e11%3A0xd6be36aa381e473e!2sEl%20Sabor%20Del%20Mar!5e0!3m2!1ses!2sdo!4v1698230000000!5m2!1ses!2sdo"
+                        class="w-full h-full"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                      </iframe>
+                    </div>
+                  </div>
+                    </div>
+                    <div class="mt-6">
+                        <h3 class="text-xl font-bold mb-2">Horario</h3>
+                        <ul class="space-y-1">
+                            <li class="flex justify-between"><span>Lunes - Viernes:</span> <span>11:00 AM - 10:00 PM</span></li>
+                            <li class="flex justify-between"><span>Sábado - Domingo:</span> <span>10:00 AM - 11:00 PM</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-serif text-center text-blue-800 mb-12">Lo que dicen nuestros clientes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-blue-50 p-8 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex">
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"La mejor langosta que he probado en mi vida. El servicio fue excepcional y la vista al mar es incomparable. ¡Volveré pronto!"</p>
+                    <div class="flex items-center">
+                    <img src="assets/images/testimonials/testimonial-1.jpg" alt="Maria R." class="w-10 h-10 rounded-full mr-3">
+<div>
+                            <p class="font-bold">Maria R.</p>
+                            <p class="text-sm text-gray-500">Tripadvisor</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-blue-50 p-8 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex">
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"El ambiente es perfecto para una cena romántica. El pescado con coco es una delicia. Recomiendo reservar mesa al atardecer."</p>
+                    <div class="flex items-center">
+                    <img src="assets/images/testimonials/testimonial-2.jpg" alt="Carlos M." class="w-10 h-10 rounded-full mr-3">
+<div>
+                            <p class="font-bold">Carlos M.</p>
+                            <p class="text-sm text-gray-500">Google</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="bg-blue-50 p-8 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex">
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                            <i data-feather="star" class="w-5 h-5 text-amber-500"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Venimos cada año de vacaciones y nunca nos decepciona. El mofongo de camarones es nuestro favorito. ¡El mejor restaurante de Boca Chica!"</p>
+                    <div class="flex items-center">
+                    <img src="assets/images/testimonials/testimonial-3.jpg" alt="Familia López" class="w-10 h-10 rounded-full mr-3">
+<div>
+                            <p class="font-bold">Familia López</p>
+                            <p class="text-sm text-gray-500">Facebook</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Preview -->
+    <section class="py-16 bg-blue-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-serif text-center text-blue-800 mb-12">Galería</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <a href="" data-lightbox="gallery" class="overflow-hidden rounded-lg hover:opacity-90 transition-all">
+                    <img src="picture5.png" alt="Vista del restaurante" class="w-full h-full object-cover">
+                </a>
+                <a href="assets/images/gallery/food-1.jpg" data-lightbox="gallery" class="overflow-hidden rounded-lg hover:opacity-90 transition-all">
+                    <img src="picture6.png" alt="Nuestros platos" class="w-full h-full object-cover">
+                </a>
+                <a href="assets/images/gallery/view-1.jpg" data-lightbox="gallery" class="overflow-hidden rounded-lg hover:opacity-90 transition-all">
+                    <img src="unnamed(3).jpg" alt="Vistas al mar" class="w-full h-full object-cover">               
+                </a>
+                <a href="assets/images/gallery/customers-1.jpg" data-lightbox="gallery" class="overflow-hidden rounded-lg hover:opacity-90 transition-all">
+                    <img src="picture7.png  " alt="Clientes disfrutando" class="w-full h-full object-cover">
+                </a>
+</div>
+            <div class="text-center mt-8">
+                <a href="galeria.html" class="inline-block border-2 border-blue-800 text-blue-800 hover:bg-blue-800 hover:text-white font-bold py-3 px-8 rounded-full transition-all">
+                    Ver más fotos
+                </a>
+            </div>
+        </div>
+    </section>
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/scroll-animator.js"></script>
+<script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        // VANTA.WAVES({
+        //     el: "#hero",
+        //     color: 0x0a4b8,
+        //     waveHeight: 20,
+        //     shininess: 50,
+        //     waveSpeed: 1.5,
+        //     zoom: 0.75
+        // });
+    </script>
+<script src=""></script>
+</body>
+</html>

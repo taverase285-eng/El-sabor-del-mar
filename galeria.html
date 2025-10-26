@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería | El Sabor del Mar</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Lightbox CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet">
+</head>
+<body class="font-sans">
+    <custom-navbar></custom-navbar>
+    
+    <!-- Gallery Header -->
+    <section class="relative py-20 bg-blue-800 text-white">
+        <div class="absolute inset-0 bg-black/50"></div>
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <h1 class="text-4xl md:text-6xl font-serif mb-4">Galería</h1>
+            <p class="text-xl md:text-2xl">Momentos inolvidables en El Sabor del Mar</p>
+        </div>
+    </section>
+
+    <!-- Gallery Navigation -->
+    <div class="sticky top-16 bg-white shadow-md z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex overflow-x-auto py-4 hide-scrollbar">
+                <button class="gallery-category-btn active px-6 py-2 whitespace-nowrap" data-category="restaurante">Restaurante</button>
+                <button class="gallery-category-btn px-6 py-2 whitespace-nowrap" data-category="platos">Platos</button>
+                <button class="gallery-category-btn px-6 py-2 whitespace-nowrap" data-category="eventos">Eventos</button>
+                <button class="gallery-category-btn px-6 py-2 whitespace-nowrap" data-category="playa">Playa</button>
+                <button class="gallery-category-btn px-6 py-2 whitespace-nowrap" data-category="equipo">Equipo</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Sections -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <!-- Restaurante Gallery -->
+            <div class="gallery-section" id="restaurante">
+                <h2 class="text-3xl font-serif text-blue-800 mb-8 border-b pb-2">Nuestro Restaurante</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Item 1 -->
+                    <a href="assets/images/gallery/restaurant/exterior-1.jpg" data-lightbox="restaurante" data-title="Vista del restaurante">
+                        <img src="assets/images/gallery/restaurant/exterior-1-thumb.jpg" alt="Restaurante" class="w-full h-64 object-cover rounded-lg shadow-md hover:shadow-lg transition-all">
+                    </a>
+                    <!-- Item 2 -->
+                    <a href="assets/images/gallery/restaurant/terrace-1.jpg" data-lightbox="restaurante" data-title="Terraza frente al mar">
+                        <img src="assets/images/gallery/restaurant/terrace-1-thumb.jpg" alt="Terraza" class="w-full h-64 object-cover rounded-lg shadow-md hover:shadow-lg transition-all">
+                    </a>
+                    <!-- Item 3 -->
+                    <a href="assets/images/gallery/restaurant/bar-1.jpg" data-lightbox="restaurante" data-title="Bar principal">
+                        <img src="assets/images/gallery/restaurant/bar-1-thumb.jpg" alt="Bar" class="w-full h-64 object-cover rounded-lg shadow-md hover:shadow-lg transition-all">
+                    </a>
+                    <!-- Item 4 -->
+                    <a href="assets/images/gallery/restaurant/night-1.jpg" data-lightbox="restaurante" data-title="Vista nocturna">
+                        <img src="assets/images/gallery/restaurant/night-1-thumb.jpg" alt="Noche" class="w-full h-64 object-cover rounded-lg shadow-md hover:shadow-lg transition-all">
+                    </a>
+                    <!-- Item 5 -->
+                    <a href="assets/images/gallery/restaurant/interior-1.jpg" data-lightbox="restaurante" data-title="Sala interior">
+                        <img src="assets/images/gallery/restaurant/interior-1-thumb.jpg" alt="Interior" class="w-full h-64 object-cover rounded-lg shadow-md hover:shadow-lg transition-all">
+                    </a>
+                    <!-- Item 6 -->
+                    <a href="assets/images/gallery/restaurant/sunset-1.jpg" data-lightbox="restaurante" data-title="Puesta de sol">
+                        <img src="assets/images/gallery/restaurant/sunset-1-thumb.jpg" alt="Atardecer" class="w-full h-64 object-cover rounded-lg shadow-md hover:shadow-lg transition-all">
+                    </a>
+</div>
+            </div>
+
+            <!-- Other gallery sections would follow the same pattern... -->
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="py-16 bg-blue-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-serif text-center text-blue-800 mb-12">Nuestro Ambiente</h2>
+            <div class="aspect-w-16 aspect-h-9 bg-gray-200 rounded-lg overflow-hidden">
+                <!-- Video placeholder - would be replaced with actual video embed -->
+                <div class="w-full h-full flex items-center justify-center bg-gray-300">
+                    <video class="w-full h-auto max-w-3xl" controls>
+                        <source src="videos/video.mp4" type="video/mp4">
+                        Tu navegador no soporta videos.
+                    </video>
+                    <p class="text-gray-500 text-xl">Video del restaurante</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <!-- Lightbox JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+    
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        
+        // Gallery category switching
+        document.querySelectorAll('.gallery-category-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                // Remove active class from all buttons
+                document.querySelectorAll('.gallery-category-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+                
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                // Hide all gallery sections
+                document.querySelectorAll('.gallery-section').forEach(section => {
+                    section.classList.add('hidden');
+                });
+                
+                // Show selected gallery section
+                const category = this.dataset.category;
+                document.getElementById(category).classList.remove('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
